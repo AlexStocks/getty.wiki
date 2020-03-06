@@ -1,7 +1,7 @@
 # Question
 I found a strange problem during unit testing, [The PR](https://github.com/AlexStocks/getty/pull/29).
 
-The strange thing is that I did unit test results in other system (go version1.13/darwin amd64/linux amd64) without problems, but I have problems in travis env. -,-!
+The strange thing is that I did unit test results in other system (go version1.13/darwin amd64/linux amd64) without fault, but fault in travis env. -,-!
 
 When use the follow code to start UDP server's listener. The client can't be assigned a random addr.
 
